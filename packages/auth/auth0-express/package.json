@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "description": "Basic Express server using Auth0",
   "scripts": {
-    "build": "npx tsc",
+    "build": "tsc",
     "start": "node dist/server.js",
     "dev": "nodemon src/server.ts"
   },
@@ -15,6 +15,7 @@
   "author": "Trevor Pierce",
   "license": "MIT",
   "dependencies": {
+    "dotenv": "catalog:",
     "express": "catalog:",
     "express-openid-connect": "catalog:",
     "express-rate-limit": "catalog:"
@@ -22,7 +23,6 @@
   "devDependencies": {
     "@types/express": "catalog:",
     "@types/node": "catalog:",
-    "dotenv": "catalog:",
     "nodemon": "catalog:",
     "ts-node": "catalog:",
     "typescript": "catalog:"

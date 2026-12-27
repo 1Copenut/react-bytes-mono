@@ -104,6 +104,9 @@ importers:
 
   packages/auth/auth0-express:
     dependencies:
+      dotenv:
+        specifier: 'catalog:'
+        version: 16.4.5
       express:
         specifier: 'catalog:'
         version: 4.22.3(supports-color@5.5.0)
@@ -120,9 +123,6 @@ importers:
       '@types/node':
         specifier: 'catalog:'
         version: 20.14.2
-      dotenv:
-        specifier: 'catalog:'
-        version: 16.4.5
       nodemon:
         specifier: 'catalog:'
         version: 3.1.3
