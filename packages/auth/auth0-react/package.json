@@ -21,7 +21,7 @@
     "@types/react-dom": "catalog:",
     "@typescript-eslint/eslint-plugin": "catalog:eslint8",
     "@typescript-eslint/parser": "catalog:eslint8",
-    "@vitejs/plugin-react": "catalog:plugin-react4",
+    "@vitejs/plugin-react": "catalog:",
     "eslint": "catalog:eslint8",
     "eslint-plugin-react-hooks": "catalog:eslint8",
     "eslint-plugin-react-refresh": "catalog:",
