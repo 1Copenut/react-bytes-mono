@@ -4,6 +4,121 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+catalogs:
+  default:
+    '@auth0/auth0-react':
+      specifier: ^2.2.4
+      version: 2.2.4
+    '@types/express':
+      specifier: ^4.17.21
+      version: 4.17.21
+    '@types/node':
+      specifier: ^20.14.2
+      version: 20.14.2
+    '@types/react':
+      specifier: ^18.2.66
+      version: 18.3.3
+    '@types/react-dom':
+      specifier: ^18.2.22
+      version: 18.3.0
+    '@typescript-eslint/eslint-plugin':
+      specifier: ^8.65.0
+      version: 8.71.0
+    '@typescript-eslint/parser':
+      specifier: ^8.65.0
+      version: 8.71.0
+    '@vitejs/plugin-react':
+      specifier: ^6.0.2
+      version: 6.0.4
+    dotenv:
+      specifier: ^16.4.5
+      version: 16.4.5
+    eslint:
+      specifier: ^10.8.0
+      version: 10.11.0
+    eslint-plugin-react-hooks:
+      specifier: ^7.1.1
+      version: 7.1.1
+    eslint-plugin-react-refresh:
+      specifier: ^0.4.19
+      version: 0.4.19
+    express:
+      specifier: ^4.22.3
+      version: 4.22.3
+    express-openid-connect:
+      specifier: ^2.17.1
+      version: 2.17.1
+    express-rate-limit:
+      specifier: ^7.3.1
+      version: 7.3.1
+    globals:
+      specifier: ^15.15.0
+      version: 15.15.0
+    nodemon:
+      specifier: ^3.1.3
+      version: 3.1.3
+    react:
+      specifier: ^18.3.1
+      version: 18.3.1
+    react-dom:
+      specifier: ^18.3.1
+      version: 18.3.1
+    react-router-dom:
+      specifier: ^7.18.4
+      version: 7.18.4
+    ts-node:
+      specifier: ^10.9.2
+      version: 10.9.2
+    typescript:
+      specifier: ^5.7.2
+      version: 5.7.3
+    typescript-eslint:
+      specifier: ^8.24.1
+      version: 8.26.0
+    vite:
+      specifier: ^8.1.7
+      version: 8.1.7
+  eslint8:
+    '@typescript-eslint/eslint-plugin':
+      specifier: ^7.2.0
+      version: 7.12.0
+    '@typescript-eslint/parser':
+      specifier: ^7.2.0
+      version: 7.12.0
+    eslint:
+      specifier: ^8.57.0
+      version: 8.57.0
+    eslint-plugin-react-hooks:
+      specifier: ^4.6.0
+      version: 4.6.2
+  eslint9:
+    '@eslint/js':
+      specifier: ^9.21.0
+      version: 9.22.0
+    eslint:
+      specifier: ^9.21.0
+      version: 9.22.0
+    eslint-plugin-react-hooks:
+      specifier: ^5.1.0
+      version: 5.2.0
+  plugin-react4:
+    '@vitejs/plugin-react':
+      specifier: ^4.3.4
+      version: 4.3.4
+  react19:
+    '@types/react':
+      specifier: ^19.0.10
+      version: 19.0.10
+    '@types/react-dom':
+      specifier: ^19.0.4
+      version: 19.0.4
+    react:
+      specifier: ^19.0.0
+      version: 19.0.0
+    react-dom:
+      specifier: ^19.0.0
+      version: 19.0.0
+
 importers:
 
   .: {}
@@ -11,213 +126,213 @@ importers:
   packages/auth/auth0-express:
     dependencies:
       express:
-        specifier: ^4.22.3
+        specifier: 'catalog:'
         version: 4.22.3(supports-color@5.5.0)
       express-openid-connect:
-        specifier: ^2.17.1
+        specifier: 'catalog:'
         version: 2.17.1(express@4.22.3(supports-color@5.5.0))(supports-color@5.5.0)
       express-rate-limit:
-        specifier: ^7.3.1
+        specifier: 'catalog:'
         version: 7.3.1(express@4.22.3(supports-color@5.5.0))
     devDependencies:
       '@types/express':
-        specifier: ^4.17.21
+        specifier: 'catalog:'
         version: 4.17.21
       '@types/node':
-        specifier: ^20.14.2
+        specifier: 'catalog:'
         version: 20.14.2
       dotenv:
-        specifier: ^16.4.5
+        specifier: 'catalog:'
         version: 16.4.5
       nodemon:
-        specifier: ^3.1.3
+        specifier: 'catalog:'
         version: 3.1.3
       ts-node:
-        specifier: ^10.9.2
+        specifier: 'catalog:'
         version: 10.9.2(@types/node@20.14.2)(typescript@5.7.3)
       typescript:
-        specifier: ^5.4.5
+        specifier: 'catalog:'
         version: 5.7.3
 
   packages/auth/auth0-react:
     dependencies:
       '@auth0/auth0-react':
-        specifier: ^2.2.4
+        specifier: 'catalog:'
         version: 2.2.4(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react:
-        specifier: ^18.2.0
+        specifier: 'catalog:'
         version: 18.3.1
       react-dom:
-        specifier: ^18.2.0
+        specifier: 'catalog:'
         version: 18.3.1(react@18.3.1)
       react-router-dom:
-        specifier: ^7.18.4
+        specifier: 'catalog:'
         version: 7.18.4(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
     devDependencies:
       '@types/react':
-        specifier: ^18.2.66
+        specifier: 'catalog:'
         version: 18.3.3
       '@types/react-dom':
-        specifier: ^18.2.22
+        specifier: 'catalog:'
         version: 18.3.0
       '@typescript-eslint/eslint-plugin':
-        specifier: ^7.2.0
+        specifier: catalog:eslint8
         version: 7.12.0(@typescript-eslint/parser@7.12.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3))(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)
       '@typescript-eslint/parser':
-        specifier: ^7.2.0
+        specifier: catalog:eslint8
         version: 7.12.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)
       '@vitejs/plugin-react':
-        specifier: ^4.2.1
+        specifier: catalog:plugin-react4
         version: 4.3.4(supports-color@7.2.0)(vite@8.1.7)
       eslint:
-        specifier: ^8.57.0
+        specifier: catalog:eslint8
         version: 8.57.0(supports-color@7.2.0)
       eslint-plugin-react-hooks:
-        specifier: ^4.6.0
+        specifier: catalog:eslint8
         version: 4.6.2(eslint@8.57.0(supports-color@7.2.0))
       eslint-plugin-react-refresh:
-        specifier: ^0.4.6
+        specifier: 'catalog:'
         version: 0.4.19(eslint@8.57.0(supports-color@7.2.0))
       typescript:
-        specifier: ^5.2.2
+        specifier: 'catalog:'
         version: 5.7.3
       vite:
-        specifier: ^8.1.7
+        specifier: 'catalog:'
         version: 8.1.7
 
   packages/headless/dropdown-component:
     dependencies:
       react:
-        specifier: ^18.2.0
+        specifier: 'catalog:'
         version: 18.3.1
       react-dom:
-        specifier: ^18.2.0
+        specifier: 'catalog:'
         version: 18.3.1(react@18.3.1)
     devDependencies:
       '@types/react':
-        specifier: ^18.2.37
+        specifier: 'catalog:'
         version: 18.3.3
       '@types/react-dom':
-        specifier: ^18.2.15
+        specifier: 'catalog:'
         version: 18.3.0
       '@typescript-eslint/eslint-plugin':
-        specifier: ^6.10.0
-        version: 6.21.0(@typescript-eslint/parser@6.21.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3))(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)
+        specifier: catalog:eslint8
+        version: 7.12.0(@typescript-eslint/parser@7.12.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3))(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)
       '@typescript-eslint/parser':
-        specifier: ^6.10.0
-        version: 6.21.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)
+        specifier: catalog:eslint8
+        version: 7.12.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)
       '@vitejs/plugin-react':
-        specifier: ^6.0.2
+        specifier: 'catalog:'
         version: 6.0.4(vite@8.1.7)
       eslint:
-        specifier: ^8.53.0
+        specifier: catalog:eslint8
         version: 8.57.0(supports-color@7.2.0)
       eslint-plugin-react-hooks:
-        specifier: ^4.6.0
+        specifier: catalog:eslint8
         version: 4.6.2(eslint@8.57.0(supports-color@7.2.0))
       eslint-plugin-react-refresh:
-        specifier: ^0.4.4
+        specifier: 'catalog:'
         version: 0.4.19(eslint@8.57.0(supports-color@7.2.0))
       typescript:
-        specifier: ^5.2.2
+        specifier: 'catalog:'
         version: 5.7.3
       vite:
-        specifier: ^8.1.7
+        specifier: 'catalog:'
         version: 8.1.7
 
   packages/headless/tab-component:
     dependencies:
       react:
-        specifier: ^18.2.0
+        specifier: 'catalog:'
         version: 18.3.1
       react-dom:
-        specifier: ^18.2.0
+        specifier: 'catalog:'
         version: 18.3.1(react@18.3.1)
     devDependencies:
       '@types/react':
-        specifier: ^18.2.43
+        specifier: 'catalog:'
         version: 18.3.3
       '@types/react-dom':
-        specifier: ^18.2.17
+        specifier: 'catalog:'
         version: 18.3.0
       '@typescript-eslint/eslint-plugin':
-        specifier: ^8.65.0
+        specifier: 'catalog:'
         version: 8.71.0(@typescript-eslint/parser@8.71.0(eslint@10.11.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3))(eslint@10.11.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)
       '@typescript-eslint/parser':
-        specifier: ^8.65.0
+        specifier: 'catalog:'
         version: 8.71.0(eslint@10.11.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)
       '@vitejs/plugin-react':
-        specifier: ^6.0.2
+        specifier: 'catalog:'
         version: 6.0.4(vite@8.1.7)
       eslint:
-        specifier: ^10.8.0
+        specifier: 'catalog:'
         version: 10.11.0(supports-color@7.2.0)
       eslint-plugin-react-hooks:
-        specifier: ^7.1.1
+        specifier: 'catalog:'
         version: 7.1.1(eslint@10.11.0(supports-color@7.2.0))(supports-color@7.2.0)
       eslint-plugin-react-refresh:
-        specifier: ^0.4.5
+        specifier: 'catalog:'
         version: 0.4.19(eslint@10.11.0(supports-color@7.2.0))
       typescript:
-        specifier: ^5.2.2
+        specifier: 'catalog:'
         version: 5.7.3
       vite:
-        specifier: ^8.1.7
+        specifier: 'catalog:'
         version: 8.1.7
 
   packages/islands/react-island-proof:
     dependencies:
       react:
-        specifier: ^18.3.1
+        specifier: 'catalog:'
         version: 18.3.1
       react-dom:
-        specifier: ^18.3.1
+        specifier: 'catalog:'
         version: 18.3.1(react@18.3.1)
       vite:
-        specifier: ^8.1.7
+        specifier: 'catalog:'
         version: 8.1.7
 
   packages/state-management/react-docs-context:
     dependencies:
       react:
-        specifier: ^19.0.0
+        specifier: catalog:react19
         version: 19.0.0
       react-dom:
-        specifier: ^19.0.0
+        specifier: catalog:react19
         version: 19.0.0(react@19.0.0)
     devDependencies:
       '@eslint/js':
-        specifier: ^9.21.0
+        specifier: catalog:eslint9
         version: 9.22.0
       '@types/react':
-        specifier: ^19.0.10
+        specifier: catalog:react19
         version: 19.0.10
       '@types/react-dom':
-        specifier: ^19.0.4
+        specifier: catalog:react19
         version: 19.0.4(@types/react@19.0.10)
       '@vitejs/plugin-react':
-        specifier: ^4.3.4
+        specifier: catalog:plugin-react4
         version: 4.3.4(supports-color@7.2.0)(vite@8.1.7)
       eslint:
-        specifier: ^9.21.0
+        specifier: catalog:eslint9
         version: 9.22.0(supports-color@7.2.0)
       eslint-plugin-react-hooks:
-        specifier: ^5.1.0
+        specifier: catalog:eslint9
         version: 5.2.0(eslint@9.22.0(supports-color@7.2.0))
       eslint-plugin-react-refresh:
-        specifier: ^0.4.19
+        specifier: 'catalog:'
         version: 0.4.19(eslint@9.22.0(supports-color@7.2.0))
       globals:
-        specifier: ^15.15.0
+        specifier: 'catalog:'
         version: 15.15.0
       typescript:
-        specifier: ~5.7.2
+        specifier: 'catalog:'
         version: 5.7.3
       typescript-eslint:
-        specifier: ^8.24.1
+        specifier: 'catalog:'
         version: 8.26.0(eslint@9.22.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)
       vite:
-        specifier: ^8.1.7
+        specifier: 'catalog:'
         version: 8.1.7
 
 packages:
@@ -694,25 +809,11 @@ packages:
   '@types/responselike@1.0.3':
     resolution: {integrity: sha512-H/+L+UkTV33uf49PH5pCAUBVPNj2nDBXTN+qS1dOwyyg24l3CcicicCA7ca+HMvJBZcFgl5r8e+RR6elsb4Lyw==}
 
-  '@types/semver@7.5.8':
-    resolution: {integrity: sha512-I8EUhyrgfLrcTkzV3TSsGyl1tSuPrEDzr0yd5m90UgNxQkyDXULk3b6MlQqTCpZpNtWe1K0hzclnZkTcLBe2UQ==}
-
   '@types/send@0.17.4':
     resolution: {integrity: sha512-x2EM6TJOybec7c52BX0ZspPodMsQUd5L6PRwOunVyVUhXiBSKf3AezDL8Dgvgt5o0UfKNfuA0eMLr2wLT4AiBA==}
 
   '@types/serve-static@1.15.7':
     resolution: {integrity: sha512-W8Ym+h8nhuRwaKPaDw34QUkwsGi6Rc4yYqvKFo5rm2FUEhCFbzVWrxXUxuKK8TASjWsysJY0nsmNCGhCOIsrOw==}
-
-  '@typescript-eslint/eslint-plugin@6.21.0':
-    resolution: {integrity: sha512-oy9+hTPCUFpngkEZUSzbf9MxI65wbKFoQYsgPdILTfbUldp5ovUuphZVe4i30emU9M/kP+T64Di0mxl7dSw3MA==}
-    engines: {node: ^16.0.0 || >=18.0.0}
-    peerDependencies:
-      '@typescript-eslint/parser': ^6.0.0 || ^6.0.0-alpha
-      eslint: ^7.0.0 || ^8.0.0
-      typescript: '*'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
 
   '@typescript-eslint/eslint-plugin@7.12.0':
     resolution: {integrity: sha512-7F91fcbuDf/d3S8o21+r3ZncGIke/+eWk0EpO21LXhDfLahriZF9CGj4fbAetEjlaBdjdSm9a6VeXbpbT6Z40Q==}
@@ -740,16 +841,6 @@ packages:
       '@typescript-eslint/parser': ^8.71.0
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
-
-  '@typescript-eslint/parser@6.21.0':
-    resolution: {integrity: sha512-tbsV1jPne5CkFQCgPBcDOt30ItF7aJoZL997JSF7MhGQqOeT3svWRYxiqlfA5RUdlHN6Fi+EI9bxqbdyAUZjYQ==}
-    engines: {node: ^16.0.0 || >=18.0.0}
-    peerDependencies:
-      eslint: ^7.0.0 || ^8.0.0
-      typescript: '*'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
 
   '@typescript-eslint/parser@7.12.0':
     resolution: {integrity: sha512-dm/J2UDY3oV3TKius2OUZIFHsomQmpHtsV0FTh1WO8EKgHLQ1QCADUqscPgTpU+ih1e21FQSRjXckHn3txn6kQ==}
@@ -781,10 +872,6 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/scope-manager@6.21.0':
-    resolution: {integrity: sha512-OwLUIWZJry80O99zvqXVEioyniJMa+d2GrqpUTqi5/v5D5rOrppJVBPa0yKCblcigC0/aYAzxxqQ1B+DS2RYsg==}
-    engines: {node: ^16.0.0 || >=18.0.0}
-
   '@typescript-eslint/scope-manager@7.12.0':
     resolution: {integrity: sha512-itF1pTnN6F3unPak+kutH9raIkL3lhH1YRPGgt7QQOh43DQKVJXmWkpb+vpc/TiDHs6RSd9CTbDsc/Y+Ygq7kg==}
     engines: {node: ^18.18.0 || >=20.0.0}
@@ -802,16 +889,6 @@ packages:
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
-
-  '@typescript-eslint/type-utils@6.21.0':
-    resolution: {integrity: sha512-rZQI7wHfao8qMX3Rd3xqeYSMCL3SoiSQLBATSiVKARdFGCYSRvmViieZjqc58jKgs8Y8i9YvVVhRbHSTA4VBag==}
-    engines: {node: ^16.0.0 || >=18.0.0}
-    peerDependencies:
-      eslint: ^7.0.0 || ^8.0.0
-      typescript: '*'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
 
   '@typescript-eslint/type-utils@7.12.0':
     resolution: {integrity: sha512-lib96tyRtMhLxwauDWUp/uW3FMhLA6D0rJ8T7HmH7x23Gk1Gwwu8UZ94NMXBvOELn6flSPiBrCKlehkiXyaqwA==}
@@ -837,10 +914,6 @@ packages:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/types@6.21.0':
-    resolution: {integrity: sha512-1kFmZ1rOm5epu9NZEZm1kckCDGj5UJEf7P1kliH4LKu/RkwpsfqqGmY2OOcUs18lSlQBKLDYBOGxRVtrMN5lpg==}
-    engines: {node: ^16.0.0 || >=18.0.0}
-
   '@typescript-eslint/types@7.12.0':
     resolution: {integrity: sha512-o+0Te6eWp2ppKY3mLCU+YA9pVJxhUJE15FV7kxuD9jgwIAa+w/ycGJBMrYDTpVGUM/tgpa9SeMOugSabWFq7bg==}
     engines: {node: ^18.18.0 || >=20.0.0}
@@ -852,15 +925,6 @@ packages:
   '@typescript-eslint/types@8.71.0':
     resolution: {integrity: sha512-cJ4OoxPGWvFnBTnSZyaU+qJzGTqPTGJY+gDchj6cRyLRdmIdt4rcsE4twj+zPfrNiWuVi38wijHzShL++Z9atQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  '@typescript-eslint/typescript-estree@6.21.0':
-    resolution: {integrity: sha512-6npJTkZcO+y2/kr+z0hc4HwNfrrP4kNYh57ek7yCNlrBjWQ1Y0OS7jiZTkgumrvkX5HkEKXFZkkdFNkaW2wmUQ==}
-    engines: {node: ^16.0.0 || >=18.0.0}
-    peerDependencies:
-      typescript: '*'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
 
   '@typescript-eslint/typescript-estree@7.12.0':
     resolution: {integrity: sha512-5bwqLsWBULv1h6pn7cMW5dXX/Y2amRqLaKqsASVwbBHMZSnHqE/HN4vT4fE0aFsiwxYvr98kqOWh1a8ZKXalCQ==}
@@ -883,12 +947,6 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/utils@6.21.0':
-    resolution: {integrity: sha512-NfWVaC8HP9T8cbKQxHcsJBY5YE1O33+jpMwN45qzWWaPDZgLIbo12toGMWnmhvCpd3sIxkpDw3Wv1B3dYrbDQQ==}
-    engines: {node: ^16.0.0 || >=18.0.0}
-    peerDependencies:
-      eslint: ^7.0.0 || ^8.0.0
-
   '@typescript-eslint/utils@7.12.0':
     resolution: {integrity: sha512-Y6hhwxwDx41HNpjuYswYp6gDbkiZ8Hin9Bf5aJQn1bpTs3afYY4GX+MPYxma8jtoIV2GRwTM/UJm/2uGCVv+DQ==}
     engines: {node: ^18.18.0 || >=20.0.0}
@@ -908,10 +966,6 @@ packages:
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
-
-  '@typescript-eslint/visitor-keys@6.21.0':
-    resolution: {integrity: sha512-JJtkDduxLi9bivAB+cYOVMtbkqdPOhZ+ZI5LC47MIRrDV4Yn2o+ZnW10Nkmr28xRpSpdJ6Sm42Hjf2+REYXm0A==}
-    engines: {node: ^16.0.0 || >=18.0.0}
 
   '@typescript-eslint/visitor-keys@7.12.0':
     resolution: {integrity: sha512-uZk7DevrQLL3vSnfFl5bj4sL75qC9D6EdjemIdbtkuUmIheWpuiiylSY01JxJE7+zGrOWDZrp1WxOuDntvKrHQ==}
@@ -1806,10 +1860,6 @@ packages:
 
   minimatch@3.1.2:
     resolution: {integrity: sha512-J7p63hRiAjw1NDEww1W7i37+ByIrOWO5XQQAzZ3VOcL0PNybwpfmV/N05zFAzwQ9USyEcX6t3UO+K5aqBQOIHw==}
-
-  minimatch@9.0.3:
-    resolution: {integrity: sha512-RHiac9mvaRw0x3AYRgDC1CxAP7HTcNrrECeA8YYJeWnpo+2Q5CegtZjaotWTWxDG3UeGA1coE05iH1mPjT/2mg==}
-    engines: {node: '>=16 || 14 >=14.17'}
 
   minimatch@9.0.5:
     resolution: {integrity: sha512-G6T0ZX48xgozx7587koeX9Ys2NYy6Gmv//P89sEte9V9whIapMNF4idKxnW2QtCcLiTWlb/wfCabAtAFWhhBow==}
@@ -2838,8 +2888,6 @@ snapshots:
     dependencies:
       '@types/node': 20.14.2
 
-  '@types/semver@7.5.8': {}
-
   '@types/send@0.17.4':
     dependencies:
       '@types/mime': 1.3.5
@@ -2850,26 +2898,6 @@ snapshots:
       '@types/http-errors': 2.0.4
       '@types/node': 20.14.2
       '@types/send': 0.17.4
-
-  '@typescript-eslint/eslint-plugin@6.21.0(@typescript-eslint/parser@6.21.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3))(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)':
-    dependencies:
-      '@eslint-community/regexpp': 4.12.2
-      '@typescript-eslint/parser': 6.21.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)
-      '@typescript-eslint/scope-manager': 6.21.0
-      '@typescript-eslint/type-utils': 6.21.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)
-      '@typescript-eslint/utils': 6.21.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)
-      '@typescript-eslint/visitor-keys': 6.21.0
-      debug: 4.4.3(supports-color@7.2.0)
-      eslint: 8.57.0(supports-color@7.2.0)
-      graphemer: 1.4.0
-      ignore: 5.3.1
-      natural-compare: 1.4.0
-      semver: 7.8.5
-      ts-api-utils: 1.3.0(typescript@5.7.3)
-    optionalDependencies:
-      typescript: 5.7.3
-    transitivePeerDependencies:
-      - supports-color
 
   '@typescript-eslint/eslint-plugin@7.12.0(@typescript-eslint/parser@7.12.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3))(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)':
     dependencies:
@@ -2922,19 +2950,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/parser@6.21.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)':
-    dependencies:
-      '@typescript-eslint/scope-manager': 6.21.0
-      '@typescript-eslint/types': 6.21.0
-      '@typescript-eslint/typescript-estree': 6.21.0(supports-color@7.2.0)(typescript@5.7.3)
-      '@typescript-eslint/visitor-keys': 6.21.0
-      debug: 4.4.3(supports-color@7.2.0)
-      eslint: 8.57.0(supports-color@7.2.0)
-    optionalDependencies:
-      typescript: 5.7.3
-    transitivePeerDependencies:
-      - supports-color
-
   '@typescript-eslint/parser@7.12.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)':
     dependencies:
       '@typescript-eslint/scope-manager': 7.12.0
@@ -2981,11 +2996,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/scope-manager@6.21.0':
-    dependencies:
-      '@typescript-eslint/types': 6.21.0
-      '@typescript-eslint/visitor-keys': 6.21.0
-
   '@typescript-eslint/scope-manager@7.12.0':
     dependencies:
       '@typescript-eslint/types': 7.12.0
@@ -3004,18 +3014,6 @@ snapshots:
   '@typescript-eslint/tsconfig-utils@8.71.0(typescript@5.7.3)':
     dependencies:
       typescript: 5.7.3
-
-  '@typescript-eslint/type-utils@6.21.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)':
-    dependencies:
-      '@typescript-eslint/typescript-estree': 6.21.0(supports-color@7.2.0)(typescript@5.7.3)
-      '@typescript-eslint/utils': 6.21.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)
-      debug: 4.4.3(supports-color@7.2.0)
-      eslint: 8.57.0(supports-color@7.2.0)
-      ts-api-utils: 1.3.0(typescript@5.7.3)
-    optionalDependencies:
-      typescript: 5.7.3
-    transitivePeerDependencies:
-      - supports-color
 
   '@typescript-eslint/type-utils@7.12.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)':
     dependencies:
@@ -3052,28 +3050,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/types@6.21.0': {}
-
   '@typescript-eslint/types@7.12.0': {}
 
   '@typescript-eslint/types@8.26.0': {}
 
   '@typescript-eslint/types@8.71.0': {}
-
-  '@typescript-eslint/typescript-estree@6.21.0(supports-color@7.2.0)(typescript@5.7.3)':
-    dependencies:
-      '@typescript-eslint/types': 6.21.0
-      '@typescript-eslint/visitor-keys': 6.21.0
-      debug: 4.4.3(supports-color@7.2.0)
-      globby: 11.1.0
-      is-glob: 4.0.3
-      minimatch: 9.0.3
-      semver: 7.8.5
-      ts-api-utils: 1.3.0(typescript@5.7.3)
-    optionalDependencies:
-      typescript: 5.7.3
-    transitivePeerDependencies:
-      - supports-color
 
   '@typescript-eslint/typescript-estree@7.12.0(supports-color@7.2.0)(typescript@5.7.3)':
     dependencies:
@@ -3119,20 +3100,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@6.21.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)':
-    dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@8.57.0(supports-color@7.2.0))
-      '@types/json-schema': 7.0.15
-      '@types/semver': 7.5.8
-      '@typescript-eslint/scope-manager': 6.21.0
-      '@typescript-eslint/types': 6.21.0
-      '@typescript-eslint/typescript-estree': 6.21.0(supports-color@7.2.0)(typescript@5.7.3)
-      eslint: 8.57.0(supports-color@7.2.0)
-      semver: 7.8.5
-    transitivePeerDependencies:
-      - supports-color
-      - typescript
-
   '@typescript-eslint/utils@7.12.0(eslint@8.57.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.7.3)':
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@8.57.0(supports-color@7.2.0))
@@ -3165,11 +3132,6 @@ snapshots:
       typescript: 5.7.3
     transitivePeerDependencies:
       - supports-color
-
-  '@typescript-eslint/visitor-keys@6.21.0':
-    dependencies:
-      '@typescript-eslint/types': 6.21.0
-      eslint-visitor-keys: 3.4.3
 
   '@typescript-eslint/visitor-keys@7.12.0':
     dependencies:
@@ -4144,10 +4106,6 @@ snapshots:
   minimatch@3.1.2:
     dependencies:
       brace-expansion: 1.1.21
-
-  minimatch@9.0.3:
-    dependencies:
-      brace-expansion: 2.1.7
 
   minimatch@9.0.5:
     dependencies:

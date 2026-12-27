@@ -15,16 +15,16 @@
   "author": "Trevor Pierce",
   "license": "MIT",
   "dependencies": {
-    "express": "^4.22.3",
-    "express-openid-connect": "^2.17.1",
-    "express-rate-limit": "^7.3.1"
+    "express": "catalog:",
+    "express-openid-connect": "catalog:",
+    "express-rate-limit": "catalog:"
   },
   "devDependencies": {
-    "@types/express": "^4.17.21",
-    "@types/node": "^20.14.2",
-    "dotenv": "^16.4.5",
-    "nodemon": "^3.1.3",
-    "ts-node": "^10.9.2",
-    "typescript": "^5.4.5"
+    "@types/express": "catalog:",
+    "@types/node": "catalog:",
+    "dotenv": "catalog:",
+    "nodemon": "catalog:",
+    "ts-node": "catalog:",
+    "typescript": "catalog:"
   }
 }
