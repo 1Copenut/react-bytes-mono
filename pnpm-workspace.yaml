@@ -27,3 +27,6 @@ catalog:
   typescript: ^5.9.3
   typescript-eslint: ^8.71.0
   vite: ^8.4.4
+
+allowBuilds:
+  browser-tabs-lock: false # postinstall only prints an ad
