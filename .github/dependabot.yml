@@ -11,3 +11,6 @@ updates:
         applies-to: security-updates
         patterns:
           - "*"
+      actions:
+        patterns:
+          - "*"
