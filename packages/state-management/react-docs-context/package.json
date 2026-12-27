@@ -14,16 +14,11 @@
     "react-dom": "catalog:react19"
   },
   "devDependencies": {
-    "@eslint/js": "catalog:eslint9",
     "@types/react": "catalog:react19",
     "@types/react-dom": "catalog:react19",
     "@vitejs/plugin-react": "catalog:",
-    "eslint": "catalog:eslint9",
-    "eslint-plugin-react-hooks": "catalog:eslint9",
-    "eslint-plugin-react-refresh": "catalog:",
-    "globals": "catalog:",
+    "eslint": "catalog:",
     "typescript": "catalog:",
-    "typescript-eslint": "catalog:",
     "vite": "catalog:"
   }
 }
