@@ -1,0 +1,13 @@
+version: 2
+updates:
+  - package-ecosystem: "npm" # covers pnpm
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # Turns off routine version PRs. Security PRs are not affected by this limit.
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
